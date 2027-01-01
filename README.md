@@ -76,6 +76,7 @@ Six apps were built from pasted plans before this skill was written. These fault
 
 - [21 iPhone app ideas](https://github.com/allen-hsu/ios-app-ideas), each with a review that shows why people want it
 - [Check your own idea](https://appopportunity.com/check?ref=github): see the bad reviews of every rival app
+- [Check your app name](https://appopportunity.com/app-name-checker?ref=github): App Store, .com and .app
 
 ## License
 
