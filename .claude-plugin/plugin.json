@@ -1,0 +1,10 @@
+{
+  "name": "build-ios-app",
+  "displayName": "Build an iPhone app",
+  "version": "1.0.0",
+  "description": "Turns an idea or a plan into a tested Xcode project in SwiftUI, with purchases, translations and App Store texts.",
+  "author": { "name": "AppOpportunity", "email": "support@appopportunity.com", "url": "https://appopportunity.com" },
+  "homepage": "https://github.com/allen-hsu/build-ios-app",
+  "license": "MIT",
+  "keywords": ["ios", "iphone", "swiftui", "xcode", "storekit", "xctest", "app-store"]
+}

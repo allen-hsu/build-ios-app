@@ -1,0 +1,6 @@
+{
+  "name": "build-ios-app",
+  "description": "A skill that builds iPhone apps.",
+  "owner": { "name": "AppOpportunity", "email": "support@appopportunity.com" },
+  "plugins": [{ "name": "build-ios-app", "source": "./", "description": "Turns an idea or a plan into a tested Xcode project in SwiftUI, with purchases, translations and App Store texts." }]
+}

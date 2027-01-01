@@ -1,0 +1,20 @@
+{
+  "identifier" : "5E1F00A1",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "__PRICE__",
+      "familyShareable" : false,
+      "internalID" : "5E1F00A2",
+      "localizations" : [
+        { "description" : "Opens everything, paid once", "displayName" : "Full version", "locale" : "en_US" }
+      ],
+      "productID" : "__ID__.full",
+      "referenceName" : "Full version, once",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : { "_failTransactionsEnabled" : false, "_locale" : "en_US", "_storefront" : "USA", "_storeKitErrors" : [] },
+  "subscriptionGroups" : [],
+  "version" : { "major" : 3, "minor" : 0 }
+}
