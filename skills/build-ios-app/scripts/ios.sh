@@ -76,7 +76,8 @@ test)
     -default-test-execution-time-allowance "$LIMIT" -maximum-test-execution-time-allowance "$LIMIT" -collect-test-diagnostics never "$@"; }
   # The first process after an install sends purchases to Apple's own servers, although the test shop is open:
   # a sign-in window appears and the test never ends. From the second process on it works. So one empty test goes first.
-  if [[ " $* " == *" PurchaseTests"* ]] && ! xcrun simctl get_app_container "$D" "$ID" >/dev/null 2>&1; then run "-only-testing:${N}Tests/PurchaseTests/testTheShopOpens" > $B/first.log 2>&1; fi
+  if [[ " $* " == *" PurchaseTests"* ]] && { [ ! $B/shop -nt $B/built ] || ! xcrun simctl get_app_container "$D" "$ID" >/dev/null 2>&1; }; then
+    run "-only-testing:${N}Tests/PurchaseTests/testTheShopOpens" > $B/first.log 2>&1 && touch $B/shop; fi
   stale
   # Every result appears when it is there, so a run that is stopped still says how far it came
   : > $B/test.log; tail -f $B/test.log 9>&- > >(awk '/error:|Test Case .*(passed|failed)|AUDIT|NOTE|STOPPED|crashed|\*\* TEST/ && n++ < 80 { print substr($0, 1, 400); fflush() }') & T=$!; trap 'kill $T 2>/dev/null' EXIT
