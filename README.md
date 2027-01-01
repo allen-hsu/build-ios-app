@@ -76,7 +76,12 @@ Six apps were built from pasted plans before this skill was written. These fault
 
 - [21 iPhone app ideas](https://github.com/allen-hsu/ios-app-ideas), each with a review that shows why people want it
 - [Check your own idea](https://appopportunity.com/check?ref=github): see the bad reviews of every rival app
-- [Check your app name](https://appopportunity.com/app-name-checker?ref=github): App Store, .com and .app
+
+## Name and keywords
+
+- [App name checker](https://appopportunity.com/app-name-checker?ref=github): App Store, .com and .app
+- [App name generator](https://appopportunity.com/app-name-generator?ref=github): six names that no iPhone app has
+- [App Store keyword tool](https://appopportunity.com/app-store-keyword-tool?ref=github): how hard a keyword is, easier ones, and the line to paste into App Store Connect
 
 ## License
 
