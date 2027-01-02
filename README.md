@@ -1,4 +1,4 @@
-# Build an iPhone app with Claude Code
+# Build an iPhone app with Claude Code, Codex or Cursor
 
 Paste an idea or a plan. This skill builds the Xcode project, tests it in the simulator and looks at every screen.
 
@@ -11,6 +11,8 @@ Paste an idea or a plan. This skill builds the Xcode project, tests it in the si
 ```bash
 npx skills add allen-hsu/build-ios-app
 ```
+
+For Claude Code, Codex, Cursor, Antigravity and every coding agent that reads skills.
 
 Or as a Claude Code plugin:
 
@@ -74,7 +76,7 @@ Six apps were built from pasted plans before this skill was written. These fault
 
 ## No idea yet?
 
-- [21 iPhone app ideas](https://github.com/allen-hsu/ios-app-ideas), each with a review that shows why people want it
+- [20 iPhone app ideas](https://github.com/allen-hsu/ios-app-ideas), each with a review that shows why people want it
 - [Check your own idea](https://appopportunity.com/check?ref=github): see the bad reviews of every rival app
 
 ## Name and keywords
