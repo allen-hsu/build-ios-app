@@ -33,6 +33,14 @@ Or paste a whole plan. Three are free: [cross-stitch tracker](https://github.com
 
 Writing takes 15 to 30 minutes. With building and testing, count on one to two hours.
 
+## What is a good prompt to build a whole iPhone app?
+
+One that says who the app is for, what to build first, what to leave out and what it costs. [This free prompt](https://appopportunity.com/blog/claude-code-iphone-app-prompt?ref=github) built a bowling scorebook in 1 h 57 min, for $5.38 at API prices.
+
+## Can I build an iPhone app on Windows?
+
+Yes, with Expo in place of Xcode: [every command, step by step](https://appopportunity.com/blog/iphone-app-without-mac?ref=github). This skill needs a Mac.
+
 ## What you get
 
 | In the project | What it is |
